@@ -1,21 +1,21 @@
 # Hi, I'm Ilay Gal 👋
 
-**Data Analyst & Instructor** · SQL · Excel · Power BI · Python · Statistics
+**Data Analyst & Instructor** · SQL · Python · Power BI · Excel · Statistics
 
-I turn messy data into reports and dashboards people can make decisions from, and I teach the same tools in full Data Analyst bootcamps for IDF and civilian cohorts.
+I turn messy data into reports and dashboards people can make decisions from, and I teach the same tools in full Data Analyst bootcamps.
 
-Available for fixed-price freelance work: Excel cleanup and automation, Power BI dashboards, SQL queries and reports. See my [XPlace profile](https://www.xplace.com/il/u/ilaygal380).
+Open to remote part-time, project-based and freelance data/BI and training work.
 
 ---
 
-## 📂 Projects
+## 📂 Public projects
 
-| Project | What it is |
-|---------|-----------|
-| [sql-bootcamp-curriculum](https://github.com/ilaygal/sql-bootcamp-curriculum) | Full 18-lesson SQL module on the DVD Rental schema: slides, handouts, guided and independent practice, solutions |
-| [study-platform](https://github.com/ilaygal/study-platform) | Statistics study site: 10 topics, 300 practice questions with explanations. [Live site](https://ilaygal.github.io/study-platform/) |
-| [data-proj](https://github.com/ilaygal/data-proj) | Four 90-minute pair-project briefs on real Kaggle datasets. [Live site](https://ilaygal.github.io/data-proj/) |
-| [trip-event](https://github.com/ilaygal/trip-event) | Vacation planning around concerts and sports events (Next.js, TypeScript) |
+| Project | What it is | Stack |
+|---------|-----------|-------|
+| [fretboard-freedom](https://github.com/ilaygal/fretboard-freedom) | Guitar practice app that runs in the browser and offline. [Live app](https://ilaygal.github.io/fretboard-freedom/) | TypeScript, Vite |
+| [trip-event](https://github.com/ilaygal/trip-event) | Prototype for planning trips around concerts and sports events | Next.js, TypeScript |
+
+I also build course material for the bootcamps (SQL curriculum, statistics practice, project briefs), kept private because it includes solutions.
 
 ---
 
@@ -34,3 +34,4 @@ Available for fixed-price freelance work: Excel cleanup and automation, Power BI
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/ilaygal/)
 - 📧 ilaygal380@gmail.com
+- 🧰 [XPlace profile](https://www.xplace.com/il/u/ilaygal380)
