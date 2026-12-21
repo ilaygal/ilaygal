@@ -13,7 +13,6 @@ Open to remote part-time, project-based and freelance data/BI and training work.
 
 | Project | What it is | Stack |
 |---------|-----------|-------|
-| [World Cup 2026 Match Prediction Model](https://github.com/ilaygal/wc2026-betting) | Python pipeline that pulls fixtures, odds and form data from APIs, blends Elo ratings with market-implied probabilities, flags mispriced odds and emails a pre-match report. Unit-tested, scheduled with GitHub Actions | Python, pytest, GitHub Actions |
 | [DataGym](https://github.com/ilaygal/datagym) | Adaptive daily-practice app for data students: placement check, personalized daily sets, weekly progress checks and an instructor view. 289 questions across Statistics, SQL, Python and pandas. [Live app](https://ilaygal.github.io/datagym/) | JavaScript, Google Apps Script |
 | [sql-review-room](https://github.com/ilaygal/sql-review-room) | Self-checking SQL practice in the browser (Hebrew): guided exercises and a free query playground on a preloaded database. [Live app](https://ilaygal.github.io/sql-review-room/) | SQL, SQLite (sql.js) |
 | [fretboard-freedom](https://github.com/ilaygal/fretboard-freedom) | Guitar practice app that runs in the browser and offline. [Live app](https://ilaygal.github.io/fretboard-freedom/) | TypeScript, Vite |
