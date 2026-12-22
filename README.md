@@ -4,8 +4,6 @@
 
 I turn messy data into reports and dashboards people can make decisions from, and I teach the same tools in full Data Analyst bootcamps.
 
-Open to remote part-time, project-based and freelance data/BI and training work.
-
 ---
 
 ## 📂 Public projects
