@@ -1,13 +1,12 @@
 # Hi, I'm Ilay Gal 👋
 
-**Data Analyst & Instructor** · SQL · Python · Power BI · Excel · Statistics
+**Data Analyst & BI Developer · Instructor** · SQL · Python · Power BI · Excel · Statistics
 
 I turn messy data into reports and dashboards people can make decisions from, and I teach the same tools in full Data Analyst bootcamps.
 
 ---
 
 ## 📂 Public projects
-
 
 | Project | What it is | Stack |
 |---------|-----------|-------|
